@@ -85,7 +85,7 @@ STATIC_ROOT = os.environ["PATIO_STATIC_ROOT"]
 STATICFILES_DIRS = [
     os.path.join(BASE_DIR, "static"),
 ]
-MEDIA_ROOT = Path(os.environ["PATIO_STATIC_ROOT"])
+MEDIA_ROOT = Path(os.environ["PATIO_MEDIA_ROOT"])
 MAX_UPLOAD_SIZE = os.environ["PATIO_MAX_UPLOAD_SIZE"]
 
 # Sesiones y cookies
@@ -95,5 +95,5 @@ SESSION_COOKIE_SAMESITE = 'None'
 
 # SiCCAAD
 SICCAAD_BASE_URI = os.environ["PATIO_SICCAAD_BASE_URI"]
-SICCAAD_USER = 
-SICCAAD_PASS =
+SICCAAD_USER = os.environ["PATIO_SICCAAD_USER"]
+SICCAAD_PASS = os.environ["PATIO_SICCAAD_PASS"]

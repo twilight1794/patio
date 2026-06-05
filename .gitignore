@@ -1,1 +1,13 @@
+**/__pycache__/
+**/migrations/
+*~
+.env
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.py[cod]
+/*.yaml
+/*.Dockerfile
+/Dockerfile
 *.sqlite3
